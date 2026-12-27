@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pakistan Tech Tips</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef5f1;color:#173a2b;font-family:Arial,sans-serif;line-height:1.8}header{background:#087443;color:white;text-align:center;padding:28px 15px}h1{margin:0;font-size:30px}main{max-width:600px;margin:20px auto;padding:0 14px}article{background:white;border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 2px 8px #0001}h2{margin:0 0 8px}button{background:#087443;color:white;border:0;border-radius:10px;padding:13px 20px;font-size:17px;width:100%;cursor:pointer}input{width:100%;padding:10px;border:1px solid #aaa;border-radius:8px;direction:ltr;margin:8px 0}small{color:#53665b}footer{text-align:center;padding:15px}
+</style></head><body>
+<header><h1>🇵🇰 Pakistan Tech Tips</h1><p>موبائل اور کمپیوٹر کی آسان ٹپس</p></header>
+<main><article><h2>📱 موبائل ٹپ</h2><p>موبائل کی بیٹری بچانے کے لیے اسکرین کی روشنی ضرورت کے مطابق کم رکھیں۔</p></article>
+<article><h2>💻 کمپیوٹر ٹپ</h2><p>کمپیوٹر پر فائل محفوظ کرنے کے لیے اکثر پروگراموں میں Ctrl + S دبائیں۔</p></article>
+<article><h2>دوستوں کے ساتھ شیئر کریں</h2><p>شیئر کرنا آپ کی مرضی ہے۔ یہاں کوئی مفت ڈیٹا یا انعام کا وعدہ نہیں۔</p><input id="link" readonly aria-label="Share link"><button id="share">WhatsApp پر شیئر کریں</button><p id="status" aria-live="polite"></p><small>یہ ابتدائی نمونہ ہے؛ اس میں ریفرل گنتی یا کمائی کا نظام شامل نہیں۔</small></article></main>
+<footer>Pakistan Tech Tips</footer>
+<script>
+const url = new URL(location.href); url.hash='';
+let id; try {id=localStorage.getItem('shareId');if(!id){id=Math.random().toString(36).slice(2,10);localStorage.setItem('shareId',id);}}catch(e){id='guest';}
+url.search='';url.searchParams.set('ref',id);document.getElementById('link').value=url.href;
+document.getElementById('share').onclick=()=>{if(location.protocol==='file:'){document.getElementById('status').textContent='پہلے ویب سائٹ آن لائن شائع کریں۔';return;}window.open('https://wa.me/?text='+encodeURIComponent('موبائل اور کمپیوٹر کی ٹپس: '+url.href),'_blank','noopener');};
+</script></body></html>
